@@ -1,0 +1,90 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+.firstPage{
+    height: 100vh;
+    background-color: whitesmoke ;
+}
+
+.firstSection nav {
+    display: flex;
+    justify-content: space-around;
+    align-content: center;
+    align-items: center;
+    height: 10vh;
+    background-color: white;
+    position: fixed;
+    width: 100%;
+    top: 0%;
+}
+nav .firstNav{
+    display: flex;
+    align-items: center;
+    font-size: 1.15rem;
+    font-weight: 600;
+    gap: 2px;
+
+}
+nav .firstNav img{
+    height: 8vh;
+
+}
+.middleNav a {
+    text-decoration: none;
+    margin: 0 15px;
+    color: black;
+}
+nav .btn{
+    background-color: #008080;
+    color: white;
+    font-size: 1.1rem;
+    border-radius: 8px;
+    border-color: none;
+}
+nav .middleNav a:hover{
+    /* text-decoration-style: solid; */
+    /* text-decoration: inline; */
+    font-weight: bold;
+    /* font-size: 1.09rem; */
+    color: #008080;
+}
+main .secondSection{
+    display: flex;
+    justify-content: space-around;
+    margin: 23px 0;
+    
+}
+main .secondSection div{
+    width: 35%;
+}
+main .secondSection .leftSection{
+    margin: 40px 0;
+    padding: 50px 70px;
+
+}
+main .secondSection .rightSection{
+    width: 60%;
+    margin: 70px 0;
+    padding: 25px 25px;
+    
+}
+.leftSection #button{
+    color: white;
+    background-color: #008080;
+    border-radius: 3px;
+    font-size: 1.3rem;
+    margin: 0 4px;
+}
+.leftSection .color{
+    color: #008080;
+    
+}
+.secondPage{
+    height: 90vh;
+    background-color: white ;
+}
+.thirdPage{
+    height: 90vh;
+    background-color: whitesmoke ;
+}
